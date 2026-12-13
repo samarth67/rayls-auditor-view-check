@@ -1,0 +1,171 @@
+{
+  "script": "observer_view.py",
+  "version": "1.1",
+  "rpc": "https://mainnet-rpc.rayls.com/",
+  "pin": {
+    "chainId": 72957,
+    "head": 16366209,
+    "block": 16365770,
+    "hash": "0x44de006fd3aac9f5cb42441218acb3b67dd40e252301fab9250c6a4bc49030b4",
+    "timestamp": 1797148877
+  },
+  "scan": {
+    "from": 16364271,
+    "to": 16365770,
+    "blocks_read": 1372,
+    "txs": 16,
+    "plain_native_sends": 0,
+    "contract_calls": 16,
+    "creations": 0
+  },
+  "shown": [
+    {
+      "hash": "0x584f3b235ef60fe77610cacc5fcd9acdab6547a14fbed2d6ceb5f7af252b814e",
+      "block": 16365580,
+      "from": "0x339d413ccefd986b1b3647a9cfa9cbbe70a30749",
+      "to": "0x3c2269811836af69497e5f486a85d7316753cf62",
+      "value_wei": 0,
+      "value_usdr": "0.000000",
+      "selector": "0x3161b7f6",
+      "type": "0x0",
+      "erc20_transfers": [],
+      "status": "0x1"
+    },
+    {
+      "hash": "0x89068d18ef75c70f9bd7eaeea6dee42aadfd5e776085c7fdee5278a29cb41f87",
+      "block": 16365577,
+      "from": "0x339d413ccefd986b1b3647a9cfa9cbbe70a30749",
+      "to": "0x3c2269811836af69497e5f486a85d7316753cf62",
+      "value_wei": 0,
+      "value_usdr": "0.000000",
+      "selector": "0x3161b7f6",
+      "type": "0x0",
+      "erc20_transfers": [],
+      "status": "0x1"
+    },
+    {
+      "hash": "0x10195093d5cd40e867262b59500643305196361a3d912b6143a5e406775a44b5",
+      "block": 16365353,
+      "from": "0x339d413ccefd986b1b3647a9cfa9cbbe70a30749",
+      "to": "0x3c2269811836af69497e5f486a85d7316753cf62",
+      "value_wei": 0,
+      "value_usdr": "0.000000",
+      "selector": "0x3161b7f6",
+      "type": "0x0",
+      "erc20_transfers": [],
+      "status": "0x1"
+    },
+    {
+      "hash": "0xba3dc84e954797f4f212a651071f1aa6429f429f06a96241716cd3df4bb7ff86",
+      "block": 16365351,
+      "from": "0x339d413ccefd986b1b3647a9cfa9cbbe70a30749",
+      "to": "0x3c2269811836af69497e5f486a85d7316753cf62",
+      "value_wei": 0,
+      "value_usdr": "0.000000",
+      "selector": "0x3161b7f6",
+      "type": "0x0",
+      "erc20_transfers": [],
+      "status": "0x1"
+    }
+  ],
+  "address_view": {
+    "address": "0x339d413ccefd986b1b3647a9cfa9cbbe70a30749",
+    "balance_wei": 19879453987380834214,
+    "balance_usdr": "19.879453",
+    "nonce": 371475,
+    "counterparties_in_window": 1
+  },
+  "usdce_transfers": [
+    {
+      "hash": "0x126b67cc3a2875beb1d5a3e4c9a9b23260bfcc82bd702839dece41d44b25645f",
+      "block": 16334735,
+      "tx_from": "0x24741d63d6224d7c9e1f36f3293153411338c598",
+      "token": "0x9001dbe4d68d36ab87923a2a9dfb0c745fd25001",
+      "from": "0xd19a5e28fed41fa289e92ae61b9bc5bd883db0d2",
+      "to": "0xf5df832527a452b7a6e3b7e3cdd3d67249ec03a7",
+      "raw_amount": 4411561,
+      "amount_usdce": "4.411561"
+    },
+    {
+      "hash": "0x126b67cc3a2875beb1d5a3e4c9a9b23260bfcc82bd702839dece41d44b25645f",
+      "block": 16334735,
+      "tx_from": "0x24741d63d6224d7c9e1f36f3293153411338c598",
+      "token": "0x9001dbe4d68d36ab87923a2a9dfb0c745fd25001",
+      "from": "0xf5df832527a452b7a6e3b7e3cdd3d67249ec03a7",
+      "to": "0x74c9f2b00581f1b11aa7ff05aa9f608b7389de67",
+      "raw_amount": 4411561,
+      "amount_usdce": "4.411561"
+    },
+    {
+      "hash": "0x126b67cc3a2875beb1d5a3e4c9a9b23260bfcc82bd702839dece41d44b25645f",
+      "block": 16334735,
+      "tx_from": "0x24741d63d6224d7c9e1f36f3293153411338c598",
+      "token": "0x9001dbe4d68d36ab87923a2a9dfb0c745fd25001",
+      "from": "0x74c9f2b00581f1b11aa7ff05aa9f608b7389de67",
+      "to": "0x0000000000000000000000000000000000000000",
+      "raw_amount": 4411561,
+      "amount_usdce": "4.411561"
+    },
+    {
+      "hash": "0x126b67cc3a2875beb1d5a3e4c9a9b23260bfcc82bd702839dece41d44b25645f",
+      "block": 16334735,
+      "tx_from": "0x24741d63d6224d7c9e1f36f3293153411338c598",
+      "token": "0x9001dbe4d68d36ab87923a2a9dfb0c745fd25001",
+      "from": "0xd19a5e28fed41fa289e92ae61b9bc5bd883db0d2",
+      "to": "0xf5df832527a452b7a6e3b7e3cdd3d67249ec03a7",
+      "raw_amount": 4411561,
+      "amount_usdce": "4.411561"
+    },
+    {
+      "hash": "0x126b67cc3a2875beb1d5a3e4c9a9b23260bfcc82bd702839dece41d44b25645f",
+      "block": 16334735,
+      "tx_from": "0x24741d63d6224d7c9e1f36f3293153411338c598",
+      "token": "0x9001dbe4d68d36ab87923a2a9dfb0c745fd25001",
+      "from": "0xf5df832527a452b7a6e3b7e3cdd3d67249ec03a7",
+      "to": "0x74c9f2b00581f1b11aa7ff05aa9f608b7389de67",
+      "raw_amount": 4411561,
+      "amount_usdce": "4.411561"
+    },
+    {
+      "hash": "0x126b67cc3a2875beb1d5a3e4c9a9b23260bfcc82bd702839dece41d44b25645f",
+      "block": 16334735,
+      "tx_from": "0x24741d63d6224d7c9e1f36f3293153411338c598",
+      "token": "0x9001dbe4d68d36ab87923a2a9dfb0c745fd25001",
+      "from": "0x74c9f2b00581f1b11aa7ff05aa9f608b7389de67",
+      "to": "0x0000000000000000000000000000000000000000",
+      "raw_amount": 4411561,
+      "amount_usdce": "4.411561"
+    },
+    {
+      "hash": "0x126b67cc3a2875beb1d5a3e4c9a9b23260bfcc82bd702839dece41d44b25645f",
+      "block": 16334735,
+      "tx_from": "0x24741d63d6224d7c9e1f36f3293153411338c598",
+      "token": "0x9001dbe4d68d36ab87923a2a9dfb0c745fd25001",
+      "from": "0xd19a5e28fed41fa289e92ae61b9bc5bd883db0d2",
+      "to": "0xf5df832527a452b7a6e3b7e3cdd3d67249ec03a7",
+      "raw_amount": 4411561,
+      "amount_usdce": "4.411561"
+    },
+    {
+      "hash": "0x126b67cc3a2875beb1d5a3e4c9a9b23260bfcc82bd702839dece41d44b25645f",
+      "block": 16334735,
+      "tx_from": "0x24741d63d6224d7c9e1f36f3293153411338c598",
+      "token": "0x9001dbe4d68d36ab87923a2a9dfb0c745fd25001",
+      "from": "0xf5df832527a452b7a6e3b7e3cdd3d67249ec03a7",
+      "to": "0x74c9f2b00581f1b11aa7ff05aa9f608b7389de67",
+      "raw_amount": 4411561,
+      "amount_usdce": "4.411561"
+    },
+    {
+      "hash": "0x126b67cc3a2875beb1d5a3e4c9a9b23260bfcc82bd702839dece41d44b25645f",
+      "block": 16334735,
+      "tx_from": "0x24741d63d6224d7c9e1f36f3293153411338c598",
+      "token": "0x9001dbe4d68d36ab87923a2a9dfb0c745fd25001",
+      "from": "0x74c9f2b00581f1b11aa7ff05aa9f608b7389de67",
+      "to": "0x0000000000000000000000000000000000000000",
+      "raw_amount": 4411561,
+      "amount_usdce": "4.411561"
+    }
+  ],
+  "explorer_match": true
+}

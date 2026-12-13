@@ -1,0 +1,98 @@
+C:\Users\samarth\OneDrive\Desktop\Week 6>python observer_view.py --block 16365770 --out run2.json
+observer_view.py v1.1 | 2026-12-13 08:10:45 UTC
+Read-only: no transaction is sent, no key is used.
+
+STEP 1  Pin one block
+  chainId        : 72957
+  head now       : 16366209
+  pinned block   : 16365770
+  pinned hash    : 0x44de006fd3aac9f5cb42441218acb3b67dd40e252301fab9250c6a4bc49030b4
+  block time     : 2026-12-13 08:01:17 UTC
+
+STEP 2  Scan 1500 blocks ending at the pinned block
+  blocks read    : 1372 of 1500
+  transactions   : 16
+  plain USDr sends (value > 0, no input): 0
+  contract calls : 16 | contract creations: 0
+
+STEP 3  What a stranger reads in each transaction
+  tx 0x584f3b...2b814e block 16365580
+     from  : 0x339d413ccefd986b1b3647a9cfa9cbbe70a30749
+     to    : 0x3c2269811836af69497e5f486a85d7316753cf62
+     value : 0.000000 USDr
+     input : selector 0x3161b7f6 (196 bytes)
+  tx 0x89068d...b41f87 block 16365577
+     from  : 0x339d413ccefd986b1b3647a9cfa9cbbe70a30749
+     to    : 0x3c2269811836af69497e5f486a85d7316753cf62
+     value : 0.000000 USDr
+     input : selector 0x3161b7f6 (196 bytes)
+  tx 0x101950...5a44b5 block 16365353
+     from  : 0x339d413ccefd986b1b3647a9cfa9cbbe70a30749
+     to    : 0x3c2269811836af69497e5f486a85d7316753cf62
+     value : 0.000000 USDr
+     input : selector 0x3161b7f6 (196 bytes)
+  tx 0xba3dc8...b7ff86 block 16365351
+     from  : 0x339d413ccefd986b1b3647a9cfa9cbbe70a30749
+     to    : 0x3c2269811836af69497e5f486a85d7316753cf62
+     value : 0.000000 USDr
+     input : selector 0x3161b7f6 (196 bytes)
+  -> 4 of 4 shown transactions had sender and recipient readable
+
+STEP 4  What a stranger can learn about ONE address (first sender above)
+  address        : 0x339d413ccefd986b1b3647a9cfa9cbbe70a30749
+  USDr balance at pinned block: 19.879453
+  transactions sent so far (nonce): 371475
+  counterparties in the scanned window: 1
+      0x3c2269811836af69497e5f486a85d7316753cf62 x 16
+
+STEP 5  Latest USDC.e transfers up to the pinned block (token holders and amounts)
+  tx 0x126b67...25645f block 16334735
+     from   : 0xd19a5e28fed41fa289e92ae61b9bc5bd883db0d2
+     to     : 0xf5df832527a452b7a6e3b7e3cdd3d67249ec03a7
+     amount : 4.411561 USDC.e  (raw 4411561 )
+  tx 0x126b67...25645f block 16334735
+     from   : 0xf5df832527a452b7a6e3b7e3cdd3d67249ec03a7
+     to     : 0x74c9f2b00581f1b11aa7ff05aa9f608b7389de67
+     amount : 4.411561 USDC.e  (raw 4411561 )
+  tx 0x126b67...25645f block 16334735
+     from   : 0x74c9f2b00581f1b11aa7ff05aa9f608b7389de67
+     to     : 0x0000000000000000000000000000000000000000
+     amount : 4.411561 USDC.e  (raw 4411561 )
+  tx 0x126b67...25645f block 16334735
+     from   : 0xd19a5e28fed41fa289e92ae61b9bc5bd883db0d2
+     to     : 0xf5df832527a452b7a6e3b7e3cdd3d67249ec03a7
+     amount : 4.411561 USDC.e  (raw 4411561 )
+  tx 0x126b67...25645f block 16334735
+     from   : 0xf5df832527a452b7a6e3b7e3cdd3d67249ec03a7
+     to     : 0x74c9f2b00581f1b11aa7ff05aa9f608b7389de67
+     amount : 4.411561 USDC.e  (raw 4411561 )
+  tx 0x126b67...25645f block 16334735
+     from   : 0x74c9f2b00581f1b11aa7ff05aa9f608b7389de67
+     to     : 0x0000000000000000000000000000000000000000
+     amount : 4.411561 USDC.e  (raw 4411561 )
+  tx 0x126b67...25645f block 16334735
+     from   : 0xd19a5e28fed41fa289e92ae61b9bc5bd883db0d2
+     to     : 0xf5df832527a452b7a6e3b7e3cdd3d67249ec03a7
+     amount : 4.411561 USDC.e  (raw 4411561 )
+  tx 0x126b67...25645f block 16334735
+     from   : 0xf5df832527a452b7a6e3b7e3cdd3d67249ec03a7
+     to     : 0x74c9f2b00581f1b11aa7ff05aa9f608b7389de67
+     amount : 4.411561 USDC.e  (raw 4411561 )
+  tx 0x126b67...25645f block 16334735
+     from   : 0x74c9f2b00581f1b11aa7ff05aa9f608b7389de67
+     to     : 0x0000000000000000000000000000000000000000
+     amount : 4.411561 USDC.e  (raw 4411561 )
+  -> 9 USDC.e transfers read back from the node's own receipts, each with sender, recipient and amount
+
+STEP 6  Explorer agrees with the node on the pinned block hash
+  explorer hash  : 0x44de006fd3aac9f5cb42441218acb3b67dd40e252301fab9250c6a4bc49030b4
+  match          : True
+
+SUMMARY
+  Block 16365770, hash 0x44de006fd3aac9f5cb42441218acb3b67dd40e252301fab9250c6a4bc49030b4
+  Transactions scanned: 16 (plain USDr sends: 0). USDC.e transfers read: 9.
+  Sender, recipient and token amount were readable in every one of those transfers.
+  This script tested the public chain only. It did not test Enygma, and it sent nothing.
+  Saved: run2.json
+
+C:\Users\samarth\OneDrive\Desktop\Week 6>

@@ -1,0 +1,79 @@
+{
+  "script": "observer_view.py",
+  "version": "1.0",
+  "rpc": "https://mainnet-rpc.rayls.com/",
+  "pin": {
+    "chainId": 72957,
+    "head": 16365780,
+    "block": 16365770,
+    "hash": "0x44de006fd3aac9f5cb42441218acb3b67dd40e252301fab9250c6a4bc49030b4",
+    "timestamp": 1797148877
+  },
+  "scan": {
+    "from": 16364271,
+    "to": 16365770,
+    "blocks_read": 1372,
+    "txs": 14,
+    "plain_native_sends": 0,
+    "contract_calls": 14,
+    "creations": 0
+  },
+  "shown": [
+    {
+      "hash": "0x584f3b235ef60fe77610cacc5fcd9acdab6547a14fbed2d6ceb5f7af252b814e",
+      "block": 16365580,
+      "from": "0x339d413ccefd986b1b3647a9cfa9cbbe70a30749",
+      "to": "0x3c2269811836af69497e5f486a85d7316753cf62",
+      "value_wei": 0,
+      "value_usdr": "0.000000",
+      "selector": "0x3161b7f6",
+      "type": "0x0",
+      "erc20_transfers": [],
+      "status": "0x1"
+    },
+    {
+      "hash": "0x89068d18ef75c70f9bd7eaeea6dee42aadfd5e776085c7fdee5278a29cb41f87",
+      "block": 16365577,
+      "from": "0x339d413ccefd986b1b3647a9cfa9cbbe70a30749",
+      "to": "0x3c2269811836af69497e5f486a85d7316753cf62",
+      "value_wei": 0,
+      "value_usdr": "0.000000",
+      "selector": "0x3161b7f6",
+      "type": "0x0",
+      "erc20_transfers": [],
+      "status": "0x1"
+    },
+    {
+      "hash": "0x4f3c6278d9a840e0f3015b470cfaa80b3399cbab53905cb88f60fd83ac773958",
+      "block": 16365112,
+      "from": "0x339d413ccefd986b1b3647a9cfa9cbbe70a30749",
+      "to": "0x3c2269811836af69497e5f486a85d7316753cf62",
+      "value_wei": 0,
+      "value_usdr": "0.000000",
+      "selector": "0x3161b7f6",
+      "type": "0x0",
+      "erc20_transfers": [],
+      "status": "0x1"
+    },
+    {
+      "hash": "0x19d33bcb93a06c0d287c2196a3c662d1069422b49ccb169347e3ba6cf89ef2a4",
+      "block": 16365110,
+      "from": "0x339d413ccefd986b1b3647a9cfa9cbbe70a30749",
+      "to": "0x3c2269811836af69497e5f486a85d7316753cf62",
+      "value_wei": 0,
+      "value_usdr": "0.000000",
+      "selector": "0x3161b7f6",
+      "type": "0x0",
+      "erc20_transfers": [],
+      "status": "0x1"
+    }
+  ],
+  "address_view": {
+    "address": "0x339d413ccefd986b1b3647a9cfa9cbbe70a30749",
+    "balance_wei": 19879453987380834214,
+    "balance_usdr": "19.879453",
+    "nonce": 371475,
+    "counterparties_in_window": 1
+  },
+  "explorer_match": true
+}
